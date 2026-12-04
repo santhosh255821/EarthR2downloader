@@ -1,0 +1,7 @@
+### EarthR2downloader v1.0.0 for Windows
+Fast YouTube Video (MP4) & Audio (MP3) downloader with built-in FFmpeg merging, thumbnail preview/download, and automatic `yt-dlp` updates on startup.
+
+#### Installation Notes:
+1. Download and run **`EarthR2downloader_Setup.exe`** below (no admin rights required).
+2. **Windows SmartScreen:** If a blue *"Windows protected your PC"* popup appears, click **More info → Run anyway**.
+3. **Windows 11 Smart App Control:** On newer Windows 11 PCs where Smart App Control is enabled, turn it off in Windows Security settings to install unsigned apps.
