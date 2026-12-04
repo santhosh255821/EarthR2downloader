@@ -1,3 +1,2 @@
 # EarthR2downloader
-
-sha256:74150f2f3fae78a59eb84dacf5e9b5332e968ab20351b7bea82116fda2e171f8
+https://github.com/santhosh255821/EarthR2downloader/releases/tag/v1.0.0
